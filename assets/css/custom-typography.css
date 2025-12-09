@@ -1,0 +1,892 @@
+/* Custom Typography Overrides - added 10 Nov 2025 */
+
+/*--------------------------------------------------------------
+# Global Header
+--------------------------------------------------------------*/
+.header {
+  --background-color: rgba(255, 255, 255, 0);
+  color: var(--default-color);
+  background-color: var(--background-color);
+  padding: 8px 0;
+  transition: all 0.5s;
+  z-index: 997;
+}
+
+.header .logo {
+  line-height: 1;
+}
+
+.header .logo img {
+  max-height: 32px;
+  margin-right: 8px;
+}
+
+.header .logo h1 {
+  font-size: 30px;
+  margin: 0;
+  font-weight: 700;
+  color: var(--heading-color);
+}
+
+/*--------------------------------------------------------------
+# Navigation Menu
+--------------------------------------------------------------*/
+/* Navmenu */
+.mobile-nav-toggle {
+  color: var(--nav-color);
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  font-size: 32px;
+  line-height: 0;
+  cursor: pointer;
+  display: block !important;
+  z-index: 998;
+  transition: 0.3s;
+}
+
+.mobile-nav-toggle:hover {
+  color: var(--nav-hover-color);
+}
+
+.navmenu {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  right: -300px;
+  z-index: 997;
+  transition: 0.3s;
+  width: 300px;
+  overflow: hidden;
+}
+
+.navmenu .profile-img img {
+  margin: 15px auto;
+  display: block;
+  width: 160px;
+  border: 8px solid color-mix(in srgb, var(--contrast-color), transparent 85%);
+}
+
+.navmenu .logo {
+  line-height: 1;
+  margin-bottom: 15px;
+}
+
+.navmenu .logo img {
+  max-height: 32px;
+  margin-right: 8px;
+}
+
+.navmenu .logo h1 {
+  font-size: 24px;
+  margin: 0;
+  font-weight: 700;
+  color: var(--contrast-color);
+}
+
+.navmenu .social-links {
+  margin: 0 0 20px 0;
+}
+
+.navmenu .social-links a {
+  font-size: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  background: color-mix(in srgb, var(--contrast-color), transparent 90%);
+  color: var(--contrast-color);
+  margin: 0 2px;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  transition: 0.3s;
+}
+
+.navmenu .social-links a i {
+  margin: 0;
+}
+
+.navmenu .social-links a:hover {
+  color: var(--contrast-color);
+  background: var(--accent-color);
+}
+
+.navmenu ul {
+  display: block;
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+  overflow-y: auto;
+  transition: 0.3s;
+  z-index: 998;
+}
+
+.navmenu a,
+.navmenu a:focus {
+  color: var(--nav-dropdown-color);
+  padding: 10px 20px;
+  font-family: var(--nav-font);
+  font-size: 17px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.navmenu a i,
+.navmenu a:focus i {
+  font-size: 12px;
+  line-height: 0;
+  margin-left: 5px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: 0.3s;
+  background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
+}
+
+.navmenu a i:hover,
+.navmenu a:focus i:hover {
+  background-color: var(--accent-color);
+  color: var(--contrast-color);
+}
+
+.navmenu a:hover,
+.navmenu .active,
+.navmenu .active:focus {
+  color: var(--nav-dropdown-hover-color);
+}
+
+.navmenu .active i,
+.navmenu .active:focus i {
+  background-color: var(--accent-color);
+  color: var(--contrast-color);
+  transform: rotate(180deg);
+}
+
+.navmenu .dropdown ul {
+  position: static;
+  display: none;
+  z-index: 99;
+  padding: 10px 0;
+  margin: 10px 20px;
+  box-shadow: none;
+  transition: all 0.5s ease-in-out;
+}
+
+.navmenu .dropdown>.dropdown-active {
+  display: block;
+  background-color: var(--nav-dropdown-background-color);
+  border: 1px solid color-mix(in srgb, var(--nav-dropdown-color), transparent 90%);
+}
+
+.mobile-nav-active {
+  overflow: hidden;
+}
+
+.mobile-nav-active .mobile-nav-toggle {
+  right: 310px;
+  font-size: 36px;
+}
+
+.mobile-nav-active .navmenu {
+  position: fixed;
+  overflow: hidden;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  background-color: var(--nav-mobile-background-color);
+  transition: 0.3s;
+}
+
+html { font-size: 18px; }
+
+/* Force uniform paragraph size everywhere */
+* {
+  --uniform-text-size: 1.2rem;
+}
+
+p,
+.lead,
+.section-title p,
+.about .about-content .intro p,
+.resume .experience-section .experience-cards .experience-card .card-body p,
+.services .service-item p,
+.skills .skills-summary p,
+.footer p,
+.contact-form p,
+.card-text,
+.card-body,
+.quote,
+li,
+.experience-card .card-body p,
+.timeline-marker:after,
+.skill-item p,
+.education-content p,
+div,
+.description,
+.intro,
+.content-wrapper,
+.card,
+.service-item,
+.skill-card,
+span:not(.typed):not(.purecounter):not(.stat-label):not(.skill-name):not(.skill-percentage):not(.stat-number):not(.year) {
+  font-size: 1.2rem !important; /* ~21.6px - uniform across entire site */
+  line-height: 1.75;
+}
+
+/* Increase span sizes */
+span {
+  font-size: 1.3rem !important;
+}
+
+h1 { font-size: 4.2rem; }
+h2 { font-size: 2.9rem; }
+h3 { font-size: 2.35rem; }
+h4 { font-size: 1.2rem !important; }
+h5 { font-size: 1.3rem; }
+h6 { font-size: 1.1rem; }
+
+/* Force h4 globally with higher specificity to override other styles */
+body h4, .section-title h4, .about-content h4, .service-item h4, .skill-card h4 {
+  font-size: 1.2rem !important;
+  line-height: 1.3 !important;
+}
+
+.section-title h2 { font-size: 44px; }
+.services .service-item h3 { font-size: 1.85rem; }
+
+.footer .footer-contact h3 { font-size: 1.4rem; margin-bottom: 6px; }
+.footer .footer-contact p.contact-phone,
+.footer .footer-contact p.contact-email { font-weight: 700; font-size: 1.4rem; margin-bottom: 0; color: var(--heading-color); }
+.footer .footer-contact p.contact-phone a,
+.footer .footer-contact p.contact-email a { color: var(--heading-color); text-decoration: none; }
+.footer .made-by { margin-top: 6px; font-weight: 600; }
+
+/* Social icons as images - footer */
+.footer .social-links img {
+  width: 36px;
+  height: 36px;
+  display: inline-block;
+  object-fit: contain;
+  filter: none;
+  transition: transform 0.2s ease, filter 0.2s ease;
+  box-shadow: none !important;
+}
+.footer .social-links a img:hover {
+  transform: none !important;
+  filter: none !important;
+}
+
+@media (max-width: 768px) {
+  .footer .footer-contact p.contact-phone,
+  .footer .footer-contact p.contact-email { font-size: 1.1rem; }
+  .footer .social-links img { width: 40px; height: 40px; }
+}
+
+@media (max-width: 768px) {
+  html { font-size: 17px; }
+  .hero .hero-title { font-size: 3.2rem; }
+  .section-title h2 { font-size: 36px; }
+  p, .lead, .section-title p { font-size: 1.1rem; }
+}
+
+@media (max-width: 576px) {
+  html { font-size: 16.5px; }
+  .hero .hero-title { font-size: 2.5rem; }
+  .section-title h2 { font-size: 30px; }
+  p, .lead, .section-title p { font-size: 1.05rem; }
+}
+
+/* Card link styles: bordures, ombre renforcée et hover couleur/élévation */
+.card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 80%);
+  box-shadow: 0 10px 25px color-mix(in srgb, var(--default-color), transparent 85%);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease, border-color 0.22s ease;
+  background-color: transparent;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card-link .card-body { position: relative; z-index: 2; }
+
+.card-link:hover,
+.card-link:focus {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px color-mix(in srgb, var(--default-color), transparent 90%);
+  border-color: var(--accent-color);
+  background-color: color-mix(in srgb, var(--accent-color), transparent 92%);
+}
+
+.card-link:focus { outline: 3px solid color-mix(in srgb, var(--accent-color), transparent 85%); outline-offset: 2px; }
+
+/* Ensure card titles remain readable on hover background */
+.card-link:hover .card-title { color: var(--heading-color); }
+
+@media (max-width: 768px) {
+  .card-link { box-shadow: 0 8px 20px color-mix(in srgb, var(--default-color), transparent 90%); }
+}
+
+/* Hover spécifique pour les cards de la section Blogs (#contact) :
+   - fond identique à la couleur du footer
+   - texte en blanc
+   - élévation prononcée au survol
+*/
+#contact .card-link:hover,
+#contact .card-link:focus {
+  background-color: #065cc2 !important; /* même teinte que la dark-background/footer */
+  border-color: #065cc2 !important;
+  box-shadow: 0 32px 80px rgba(6,92,194,0.35), 0 8px 16px rgba(0,0,0,0.15) !important;
+  transform: translateY(-12px) scale(1.02) !important;
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+}
+
+#contact .card-link:hover .card-title,
+#contact .card-link:hover .card-text,
+#contact .card-link:focus .card-title,
+#contact .card-link:focus .card-text {
+  color: #ffffff !important;
+}
+
+#contact .card-link:hover a,
+#contact .card-link:hover a * {
+  color: #ffffff !important;
+}
+
+/*--------------------------------------------------------------
+  Enhanced Professional Design Overrides
+  - Améliore l'apparence générale: boutons, header, hero, cartes, espacement
+--------------------------------------------------------------*/
+
+/* NOTE: removed global .container max-width to avoid breaking Bootstrap layout (nav/menu issues).
+   If you want a custom max width, use a dedicated class like .site-container instead. */
+
+/* Subtle page background to add depth */
+body {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--background-color), #f3f7ff 10%), var(--background-color));
+  margin: 0;
+  padding-top: 0;
+}
+
+/* Reduce top margin of main content */
+.main {
+  padding-top: 30px;
+}
+
+.hero {
+  padding-top: 30px !important;
+  padding-bottom: 60px !important;
+}
+
+/* Hero: responsive typography using clamp */
+.hero .hero-title {
+  font-size: clamp(2.5rem, 4vw + 1.8rem, 4.6rem);
+}
+.hero .lead {
+  font-size: clamp(1.1rem, 1.2vw + 1rem, 1.4rem);
+  color: color-mix(in srgb, var(--default-color), transparent 10%);
+}
+
+/* Buttons: more modern look */
+.btn {
+  border-radius: 999px;
+  padding: 0.8rem 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  font-size: 1.05rem;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.btn-primary {
+  background: linear-gradient(90deg, var(--accent-color), color-mix(in srgb, var(--accent-color), #072c6b 20%));
+  border: none;
+  box-shadow: 0 8px 20px color-mix(in srgb, var(--accent-color), transparent 85%);
+  color: var(--contrast-color);
+}
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 40px color-mix(in srgb, var(--accent-color), transparent 90%);
+}
+.btn-outline {
+  border: 2px solid color-mix(in srgb, var(--default-color), transparent 70%);
+  color: var(--default-color);
+}
+.btn-outline:hover {
+  background: var(--accent-color);
+  color: var(--contrast-color);
+}
+
+/* Cards: improved spacing and visual hierarchy */
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+.card .card-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+.card .card-text {
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  font-size: 1.05rem;
+}
+
+/* Force card background to surface color (blanc) for blog cards */
+.card,
+.card-link {
+  background-color: var(--surface-color) !important;
+}
+
+/* Social icons polish (footer) - circular with enlarged size and hover background */
+.footer .social-links a { 
+  display:inline-flex; 
+  align-items:center; 
+  justify-content:center; 
+  margin:0 8px;
+  padding: 8px;
+  border-radius: 50%;
+  background-color: transparent;
+  transition: background-color 0.3s ease;
+}
+.footer .social-links img { 
+  width: 44px;
+  height: 44px;
+  border-radius: 50% !important; 
+  box-shadow: none !important; 
+}
+.footer .social-links a:hover { 
+  background-color: var(--accent-color);
+}
+.footer .social-links a:hover img { 
+  transform: none !important; 
+  filter: none !important; 
+}
+
+/* Small layout tweaks */
+.section { padding: clamp(40px, 4vw, 80px) 0; }
+.section-title { padding-bottom: 32px; }
+
+/* Improve navmenu width on mobile */
+.navmenu { width: 320px; }
+
+/* Accessibility: focus states for links and buttons */
+a:focus, .btn:focus, .card-link:focus { outline: 3px solid color-mix(in srgb, var(--accent-color), transparent 85%); outline-offset: 3px; }
+
+@media (max-width: 576px) {
+  .container { padding-left: 18px; padding-right: 18px; }
+  .hero { padding: 80px 0; }
+  .btn { padding: 0.6rem 1rem; }
+}
+
+/* Podcast section: add extra spacing before the section */
+.podcast-section {
+  margin-top: 60px;
+  margin-bottom: 60px;
+}
+
+/* Hero button: white text on hover */
+.hero-actions .btn-primary {
+  color: var(--contrast-color);
+}
+
+.hero-actions .btn-primary:hover {
+  color: #ffffff !important;
+}
+
+/*--------------------------------------------------------------
+# Audio Card Section with Background Image
+--------------------------------------------------------------*/
+.audio-card-section {
+  padding: clamp(60px, 8vw, 100px) 0;
+}
+
+.audio-card-wrapper {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 32px 80px color-mix(in srgb, var(--accent-color), transparent 85%);
+  min-height: 400px;
+}
+
+.audio-card-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+}
+
+.audio-bg-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.audio-bg-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0.7) 100%);
+  backdrop-filter: blur(2px);
+}
+
+.audio-card-content {
+  position: relative;
+  z-index: 2;
+  padding: 48px 40px;
+  color: var(--contrast-color);
+}
+
+.audio-info {
+  color: var(--contrast-color);
+}
+
+.audio-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent-color), transparent 20%);
+  color: var(--contrast-color);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 20px;
+  backdrop-filter: blur(10px);
+}
+
+.audio-badge i {
+  font-size: 1rem;
+}
+
+.audio-info h3 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--contrast-color);
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.audio-info p {
+  font-size: 1.1rem;
+  color: color-mix(in srgb, var(--contrast-color), transparent 15%);
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.audio-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  color: color-mix(in srgb, var(--contrast-color), transparent 20%);
+}
+
+.meta-item i {
+  font-size: 1.1rem;
+  color: var(--accent-color);
+}
+
+/* Audio Player Container */
+.audio-player-container {
+  position: relative;
+}
+
+.audio-player-wrapper {
+  background: color-mix(in srgb, var(--surface-color), transparent 95%);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 28px;
+  border: 1px solid color-mix(in srgb, var(--contrast-color), transparent 20%);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+}
+
+.audio-player-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.audio-wave-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--accent-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.audio-wave-icon i {
+  font-size: 1.6rem;
+  color: var(--contrast-color);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+.audio-title-small h4 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--contrast-color);
+  margin: 0 0 4px 0;
+}
+
+.audio-title-small p {
+  font-size: 0.9rem;
+  color: color-mix(in srgb, var(--contrast-color), transparent 30%);
+  margin: 0;
+}
+
+.custom-audio-player {
+  display: none; /* Hide native audio player, use custom controls instead */
+}
+
+/* Custom Audio Controls */
+.audio-controls-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.btn-play-pause {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--accent-color);
+  border: none;
+  color: var(--contrast-color);
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  flex-shrink: 0;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.btn-play-pause:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.4);
+}
+
+.btn-play-pause i {
+  margin-left: 2px;
+}
+
+.audio-progress-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.audio-time {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: color-mix(in srgb, var(--contrast-color), transparent 25%);
+  font-weight: 600;
+}
+
+.audio-progress-bar {
+  width: 100%;
+  height: 6px;
+  background: color-mix(in srgb, var(--contrast-color), transparent 80%);
+  border-radius: 999px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.audio-progress {
+  height: 100%;
+  background: var(--accent-color);
+  border-radius: 999px;
+  width: 0%;
+  transition: width 0.1s linear;
+  box-shadow: 0 0 10px color-mix(in srgb, var(--accent-color), transparent 50%);
+}
+
+/* Volume Controls */
+.audio-volume-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid color-mix(in srgb, var(--contrast-color), transparent 20%);
+}
+
+.btn-volume {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--accent-color), transparent 88%);
+  border: none;
+  color: var(--accent-color);
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.btn-volume:hover {
+  background: var(--accent-color);
+  color: var(--contrast-color);
+  transform: scale(1.1);
+}
+
+.volume-slider-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.volume-slider {
+  flex: 1;
+  height: 6px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--contrast-color), transparent 80%);
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+}
+
+.volume-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--accent-color);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.volume-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+  box-shadow: 0 4px 10px color-mix(in srgb, var(--accent-color), transparent 70%);
+}
+
+.volume-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--accent-color);
+  cursor: pointer;
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.volume-slider::-moz-range-thumb:hover {
+  transform: scale(1.2);
+  box-shadow: 0 4px 10px color-mix(in srgb, var(--accent-color), transparent 70%);
+}
+
+.volume-value {
+  font-size: 0.75rem;
+  color: color-mix(in srgb, var(--contrast-color), transparent 30%);
+  font-weight: 600;
+  min-width: 35px;
+  text-align: right;
+}
+
+@media (max-width: 992px) {
+  .audio-card-content {
+    padding: 36px 28px;
+  }
+  
+  .audio-info h3 {
+    font-size: 2rem;
+  }
+  
+  .audio-player-wrapper {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .audio-card-wrapper {
+    min-height: auto;
+  }
+  
+  .audio-card-content {
+    padding: 32px 24px;
+  }
+  
+  .audio-info h3 {
+    font-size: 1.8rem;
+  }
+  
+  .audio-info p {
+    font-size: 1rem;
+  }
+  
+  .audio-meta {
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .audio-player-header {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .audio-controls-info {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .btn-play-pause {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto;
+  }
+  
+  .audio-volume-controls {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .volume-slider-wrapper {
+    width: 100%;
+  }
+  
+  .volume-value {
+    min-width: 40px;
+  }
+}
